@@ -1228,7 +1228,7 @@
       "lemma_id": 116,
       "published": true,
       "original": "GU₄",
-      "translation": "Month when the ox is headed",
+      "translation": "Month when the ox is led",
       "transliteration": "ajjaru",
       "partofspeech_id": 6,
       "partofspeech_label": "Noun",
@@ -1242,7 +1242,7 @@
       "primary_meaning": "Ajjaru (month II)",
       "editor": "Alessia",
       "literal_translation2": "",
-      "last_edit": "2024-11-03T15:38:53.299Z",
+      "last_edit": "2026-11-28T19:21:03.423Z",
       "comment": "",
       "checked": false,
       "attention": false,
@@ -9714,7 +9714,7 @@
       "primary_meaning": "normal stars",
       "editor": "Mathieu",
       "literal_translation2": "counting stars",
-      "last_edit": "2023-10-20T10:03:09.993Z",
+      "last_edit": "2026-11-28T18:53:15.566Z",
       "comment": "",
       "checked": false,
       "attention": false,
@@ -11298,7 +11298,7 @@
       "primary_meaning": "zodiac sign",
       "editor": "Thomas, Michael",
       "literal_translation2": "",
-      "last_edit": "2025-02-28T17:26:37.946Z",
+      "last_edit": "2026-11-28T18:30:15.457Z",
       "comment": "In Hipparchus zoidion is also used for distances of 30 degrees not parallel to the ecliptic, e.g. in declination. Mentioned in Susanne Hoffmann's book p. 188\nTP: not only in Hipparchus, see quote from Geminus",
       "checked": true,
       "attention": true,
@@ -12426,7 +12426,7 @@
       "primary_meaning": "zodiac sign",
       "editor": "Thomas, Michael",
       "literal_translation2": "",
-      "last_edit": "2025-02-03T15:38:37.669Z",
+      "last_edit": "2026-11-28T18:31:55.107Z",
       "comment": "",
       "checked": true,
       "attention": false,
@@ -17346,7 +17346,7 @@
       "primary_meaning": "orbit",
       "editor": "Kierán",
       "literal_translation2": "",
-      "last_edit": "2026-08-30T15:57:52.497Z",
+      "last_edit": "2026-11-28T16:00:13.228Z",
       "comment": "",
       "checked": false,
       "attention": false,
@@ -29538,7 +29538,7 @@
       "primary_meaning": "position",
       "editor": "Kierán",
       "literal_translation2": "",
-      "last_edit": "2024-02-19T09:41:12.365Z",
+      "last_edit": "2026-11-28T19:24:34.012Z",
       "comment": "",
       "checked": false,
       "attention": false,
@@ -36039,11 +36039,11 @@
       "loan_language_id": 0,
       "loan_language_label": "",
       "loan_language_value": "none",
-      "primary_meaning": "the lower stars",
+      "primary_meaning": "the lower planets",
       "editor": "Kierán",
       "literal_translation2": "",
-      "last_edit": "2025-05-11T15:44:39.852Z",
-      "comment": "",
+      "last_edit": "2026-11-28T19:00:57.443Z",
+      "comment": "corrected MO 28/11/2026",
       "checked": true,
       "attention": false,
       "loan_type": "none"
@@ -37743,10 +37743,10 @@
       "loan_language_id": 0,
       "loan_language_label": "",
       "loan_language_value": "none",
-      "primary_meaning": "the Southern Fish",
+      "primary_meaning": "Southern Fish",
       "editor": "Kierán",
       "literal_translation2": "",
-      "last_edit": "2025-01-31T15:38:58.560Z",
+      "last_edit": "2026-11-28T18:48:24.391Z",
       "comment": "TP: I think this lemma should be divided in two, with an additional lemma “notius piscis”. Is ‘piscis’ in singular also used for the constellation/sign Pisces? This is difficult to divide as we also have a lemma “pisces” of course. (Cf. Ἄρκτος where the lemma in the singular also contains the (plural) meaning for both Bears.)\n\nAlso, it is confusing when this lemma has meaning ‘the Southern Fish’, as you're other lemmata have meanings of the type “animal part of the southern Fish” (e.g. ‘caput piscis’) where southern Fish presumably means the southern Fish of the constellation Pisces ≠ Pisces Austrinus?\nAs in the Greek lemmata I would put meaning Piscis Austrinus, with a note that the constellation may not necessarily completely correspond to the modern one.",
       "checked": false,
       "attention": true,
@@ -44058,8 +44058,8 @@
       "primary_meaning": "anomaly",
       "editor": "Kierán",
       "literal_translation2": "",
-      "last_edit": "2024-12-17T16:16:15.247Z",
-      "comment": "MO is clear what this refers to in the quoted horoscope?",
+      "last_edit": "2026-11-28T15:44:19.446Z",
+      "comment": "",
       "checked": true,
       "attention": true,
       "loan_type": "none"
@@ -50370,9 +50370,9 @@
       "primary_meaning": "rotation",
       "editor": "Thomas",
       "literal_translation2": "",
-      "last_edit": "2025-03-31T15:26:00.013Z",
+      "last_edit": "2026-11-28T15:50:07.920Z",
       "comment": "",
-      "checked": false,
+      "checked": true,
       "attention": false,
       "loan_type": "none"
     },
@@ -52746,7 +52746,7 @@
       "primary_meaning": "syzygy",
       "editor": "Kierán",
       "literal_translation2": "",
-      "last_edit": "2026-10-06T10:11:59.359Z",
+      "last_edit": "2026-11-28T15:55:41.153Z",
       "comment": "",
       "checked": false,
       "attention": false,
@@ -55037,14 +55037,14 @@
       "meaning_id": 164,
       "value": "constellation",
       "lemma_id": 121,
-      "category": "astronomical term",
+      "category": "",
       "comment": ""
     },
     {
       "meaning_id": 165,
       "value": "zodiac sign",
       "lemma_id": 121,
-      "category": "astronomical term",
+      "category": "zodiac sign",
       "comment": ""
     },
     {
@@ -55779,7 +55779,7 @@
       "meaning_id": 304,
       "value": "cycle",
       "lemma_id": 219,
-      "category": "astronomical term",
+      "category": "cosmological concept",
       "comment": ""
     },
     {
@@ -55926,7 +55926,7 @@
       "meaning_id": 325,
       "value": "to appear",
       "lemma_id": 239,
-      "category": "astronomical term",
+      "category": "visual perception",
       "comment": ""
     },
     {
@@ -57711,7 +57711,7 @@
       "meaning_id": 596,
       "value": "phase of maximal eclipse",
       "lemma_id": 441,
-      "category": "astronomical term",
+      "category": "",
       "comment": "said of lunar and solar eclipses"
     },
     {
@@ -58040,7 +58040,7 @@
       "meaning_id": 644,
       "value": "retrograde motion",
       "lemma_id": 481,
-      "category": "astronomical term",
+      "category": "planetary motion",
       "comment": ""
     },
     {
@@ -58138,7 +58138,7 @@
       "meaning_id": 659,
       "value": "halo",
       "lemma_id": 490,
-      "category": "astronomical term",
+      "category": "luminous entity other than star planet luminary",
       "comment": "around moon or sun, attested in astronomical diaries and omen texts"
     },
     {
@@ -58264,7 +58264,7 @@
       "meaning_id": 677,
       "value": "of rising times",
       "lemma_id": 508,
-      "category": "astronomical term",
+      "category": "astronomical quantity",
       "comment": ""
     },
     {
@@ -58551,14 +58551,14 @@
       "meaning_id": 718,
       "value": "full month",
       "lemma_id": 542,
-      "category": "astronomical term",
+      "category": "month quality",
       "comment": "30-day month"
     },
     {
       "meaning_id": 719,
       "value": "hollow month",
       "lemma_id": 543,
-      "category": "astronomical term",
+      "category": "month quality",
       "comment": ""
     },
     {
@@ -60196,7 +60196,7 @@
       "meaning_id": 970,
       "value": "broken",
       "lemma_id": 773,
-      "category": "astronomical term",
+      "category": "eclipse phenomenon",
       "comment": "Rarely attested in connection with eclipse magnitude, meaning unclear"
     },
     {
@@ -60301,7 +60301,7 @@
       "meaning_id": 985,
       "value": "bright",
       "lemma_id": 789,
-      "category": "astronomical term",
+      "category": "brightness",
       "comment": ""
     },
     {
@@ -60322,7 +60322,7 @@
       "meaning_id": 988,
       "value": "to remain invisible",
       "lemma_id": 791,
-      "category": "astronomical term",
+      "category": "visual perception",
       "comment": "Used in connection with the invisibility of planets between their last and first appearances."
     },
     {
@@ -60581,7 +60581,7 @@
       "meaning_id": 1027,
       "value": "wandering",
       "lemma_id": 825,
-      "category": "astronomical term",
+      "category": "planetary motion",
       "comment": ""
     },
     {
@@ -60602,7 +60602,7 @@
       "meaning_id": 1030,
       "value": "path",
       "lemma_id": 828,
-      "category": "astronomical term",
+      "category": "planetary motion",
       "comment": ""
     },
     {
@@ -60651,7 +60651,7 @@
       "meaning_id": 1037,
       "value": "revolution",
       "lemma_id": 835,
-      "category": "astronomical term",
+      "category": "motion",
       "comment": ""
     },
     {
@@ -60665,7 +60665,7 @@
       "meaning_id": 1039,
       "value": "revolution",
       "lemma_id": 837,
-      "category": "astronomical term",
+      "category": "motion",
       "comment": ""
     },
     {
@@ -60847,7 +60847,7 @@
       "meaning_id": 1068,
       "value": "aspect",
       "lemma_id": 871,
-      "category": "astronomical term",
+      "category": "aspect",
       "comment": ""
     },
     {
@@ -60875,7 +60875,7 @@
       "meaning_id": 1073,
       "value": "rotation",
       "lemma_id": 875,
-      "category": "astronomical term",
+      "category": "motion",
       "comment": ""
     },
     {
@@ -60938,14 +60938,14 @@
       "meaning_id": 1083,
       "value": "position",
       "lemma_id": 886,
-      "category": "astronomical term",
+      "category": "planetary position",
       "comment": ""
     },
     {
       "meaning_id": 1084,
       "value": "motion",
       "lemma_id": 887,
-      "category": "astronomical term",
+      "category": "motion",
       "comment": ""
     },
     {
@@ -60959,14 +60959,14 @@
       "meaning_id": 1086,
       "value": "direct motion",
       "lemma_id": 889,
-      "category": "astronomical term",
+      "category": "planetary motion",
       "comment": ""
     },
     {
       "meaning_id": 1087,
       "value": "in station",
       "lemma_id": 890,
-      "category": "astronomical term",
+      "category": "",
       "comment": ""
     },
     {
@@ -61316,21 +61316,21 @@
       "meaning_id": 1150,
       "value": "setting",
       "lemma_id": 946,
-      "category": "astronomical term",
+      "category": "astronomical event",
       "comment": ""
     },
     {
       "meaning_id": 1151,
       "value": "in conjunction with the sun",
       "lemma_id": 947,
-      "category": "astronomical term",
+      "category": "synodic phenomenon",
       "comment": ""
     },
     {
       "meaning_id": 1152,
       "value": "in conjunction with the sun",
       "lemma_id": 948,
-      "category": "astronomical term",
+      "category": "synodic phenomenon",
       "comment": ""
     },
     {
@@ -61351,14 +61351,14 @@
       "meaning_id": 1155,
       "value": "in conjunction with the sun",
       "lemma_id": 951,
-      "category": "astronomical term",
+      "category": "synodic phenomenon",
       "comment": ""
     },
     {
       "meaning_id": 1156,
       "value": "in opposition to the sun",
       "lemma_id": 952,
-      "category": "astronomical term",
+      "category": "",
       "comment": ""
     },
     {
@@ -61393,7 +61393,7 @@
       "meaning_id": 1161,
       "value": "rising time",
       "lemma_id": 957,
-      "category": "astronomical term",
+      "category": "astronomical quantity",
       "comment": ""
     },
     {
@@ -61414,21 +61414,21 @@
       "meaning_id": 1164,
       "value": "solstitial",
       "lemma_id": 960,
-      "category": "astronomical term",
+      "category": "",
       "comment": "tropical sign near the solstices"
     },
     {
       "meaning_id": 1165,
       "value": "equinoctial",
       "lemma_id": 960,
-      "category": "astronomical term",
+      "category": "",
       "comment": "tropical sign near the equinox"
     },
     {
       "meaning_id": 1166,
       "value": "tropical",
       "lemma_id": 961,
-      "category": "astronomical term",
+      "category": "",
       "comment": ""
     },
     {
@@ -67817,7 +67817,7 @@
     },
     {
       "meaning_id": 2117,
-      "value": "the lower stars",
+      "value": "the lower planets",
       "lemma_id": 1807,
       "category": "",
       "comment": "referring to the lower spheres of, e.g., Moon, Mercury, Venus"
@@ -69553,7 +69553,7 @@
     },
     {
       "meaning_id": 2369,
-      "value": "the Southern Fish",
+      "value": "Southern Fish",
       "lemma_id": 2021,
       "category": "",
       "comment": "modern Piscis Austrinus"
@@ -81449,7 +81449,7 @@
       "value": "syzygy",
       "lemma_id": 6261,
       "category": "",
-      "comment": ""
+      "comment": "conjunction of sun and moon"
     },
     {
       "meaning_id": 7595,
@@ -82775,7 +82775,7 @@
     {
       "category_id": 146,
       "meaning_id": 304,
-      "category": "astronomical term"
+      "category": "cosmological concept"
     },
     {
       "category_id": 147,
@@ -82865,7 +82865,7 @@
     {
       "category_id": 167,
       "meaning_id": 165,
-      "category": "astronomical term"
+      "category": "zodiac sign"
     },
     {
       "category_id": 168,
@@ -82901,11 +82901,6 @@
       "category_id": 176,
       "meaning_id": 265,
       "category": "animal"
-    },
-    {
-      "category_id": 177,
-      "meaning_id": 164,
-      "category": "astronomical term"
     },
     {
       "category_id": 178,
@@ -83185,7 +83180,7 @@
     {
       "category_id": 262,
       "meaning_id": 325,
-      "category": "astronomical term"
+      "category": "visual perception"
     },
     {
       "category_id": 263,
@@ -83725,7 +83720,7 @@
     {
       "category_id": 401,
       "meaning_id": 1039,
-      "category": "astronomical term"
+      "category": "motion"
     },
     {
       "category_id": 402,
@@ -84198,11 +84193,6 @@
       "category": "astronomical quantity"
     },
     {
-      "category_id": 549,
-      "meaning_id": 596,
-      "category": "astronomical term"
-    },
-    {
       "category_id": 550,
       "meaning_id": 618,
       "category": "star or constellation"
@@ -84280,7 +84270,7 @@
     {
       "category_id": 568,
       "meaning_id": 644,
-      "category": "astronomical term"
+      "category": "planetary motion"
     },
     {
       "category_id": 569,
@@ -84370,7 +84360,7 @@
     {
       "category_id": 591,
       "meaning_id": 677,
-      "category": "astronomical term"
+      "category": "astronomical quantity"
     },
     {
       "category_id": 592,
@@ -84380,7 +84370,7 @@
     {
       "category_id": 593,
       "meaning_id": 718,
-      "category": "astronomical term"
+      "category": "month quality"
     },
     {
       "category_id": 594,
@@ -84610,12 +84600,12 @@
     {
       "category_id": 654,
       "meaning_id": 719,
-      "category": "astronomical term"
+      "category": "month quality"
     },
     {
       "category_id": 655,
       "meaning_id": 659,
-      "category": "astronomical term"
+      "category": "luminous entity other than star planet luminary"
     },
     {
       "category_id": 657,
@@ -85045,7 +85035,7 @@
     {
       "category_id": 759,
       "meaning_id": 867,
-      "category": "attribute of celestial position"
+      "category": "unit of celestial position"
     },
     {
       "category_id": 761,
@@ -85100,7 +85090,7 @@
     {
       "category_id": 773,
       "meaning_id": 868,
-      "category": "attribute of duration"
+      "category": "unit of time"
     },
     {
       "category_id": 775,
@@ -85500,7 +85490,7 @@
     {
       "category_id": 873,
       "meaning_id": 970,
-      "category": "astronomical term"
+      "category": "eclipse phenomenon"
     },
     {
       "category_id": 874,
@@ -85625,7 +85615,7 @@
     {
       "category_id": 905,
       "meaning_id": 985,
-      "category": "astronomical term"
+      "category": "brightness"
     },
     {
       "category_id": 907,
@@ -85660,7 +85650,7 @@
     {
       "category_id": 913,
       "meaning_id": 988,
-      "category": "astronomical term"
+      "category": "visual perception"
     },
     {
       "category_id": 914,
@@ -85710,7 +85700,7 @@
     {
       "category_id": 929,
       "meaning_id": 1030,
-      "category": "astronomical term"
+      "category": "planetary motion"
     },
     {
       "category_id": 930,
@@ -85825,7 +85815,7 @@
     {
       "category_id": 964,
       "meaning_id": 1037,
-      "category": "astronomical term"
+      "category": "motion"
     },
     {
       "category_id": 965,
@@ -85850,7 +85840,7 @@
     {
       "category_id": 971,
       "meaning_id": 1027,
-      "category": "astronomical term"
+      "category": "planetary motion"
     },
     {
       "category_id": 972,
@@ -85950,7 +85940,7 @@
     {
       "category_id": 995,
       "meaning_id": 1073,
-      "category": "astronomical term"
+      "category": "motion"
     },
     {
       "category_id": 996,
@@ -85990,7 +85980,7 @@
     {
       "category_id": 1004,
       "meaning_id": 1083,
-      "category": "astronomical term"
+      "category": "planetary position"
     },
     {
       "category_id": 1005,
@@ -86000,17 +85990,12 @@
     {
       "category_id": 1006,
       "meaning_id": 1084,
-      "category": "astronomical term"
-    },
-    {
-      "category_id": 1007,
-      "meaning_id": 1087,
-      "category": "astronomical term"
+      "category": "motion"
     },
     {
       "category_id": 1009,
       "meaning_id": 1086,
-      "category": "astronomical term"
+      "category": "planetary motion"
     },
     {
       "category_id": 1011,
@@ -86035,7 +86020,7 @@
     {
       "category_id": 1017,
       "meaning_id": 1068,
-      "category": "astronomical term"
+      "category": "aspect"
     },
     {
       "category_id": 1018,
@@ -86205,22 +86190,17 @@
     {
       "category_id": 1052,
       "meaning_id": 1150,
-      "category": "astronomical term"
+      "category": "astronomical event"
     },
     {
       "category_id": 1053,
       "meaning_id": 1151,
-      "category": "astronomical term"
+      "category": "synodic phenomenon"
     },
     {
       "category_id": 1054,
       "meaning_id": 1152,
-      "category": "astronomical term"
-    },
-    {
-      "category_id": 1055,
-      "meaning_id": 1182,
-      "category": "astrological place"
+      "category": "synodic phenomenon"
     },
     {
       "category_id": 1056,
@@ -86235,17 +86215,12 @@
     {
       "category_id": 1058,
       "meaning_id": 1155,
-      "category": "astronomical term"
-    },
-    {
-      "category_id": 1059,
-      "meaning_id": 1156,
-      "category": "astronomical term"
+      "category": "synodic phenomenon"
     },
     {
       "category_id": 1060,
       "meaning_id": 1196,
-      "category": "astrological place"
+      "category": "astrological cardine"
     },
     {
       "category_id": 1061,
@@ -86261,21 +86236,6 @@
       "category_id": 1063,
       "meaning_id": 1162,
       "category": "aspect"
-    },
-    {
-      "category_id": 1065,
-      "meaning_id": 1166,
-      "category": "astronomical term"
-    },
-    {
-      "category_id": 1066,
-      "meaning_id": 1164,
-      "category": "astronomical term"
-    },
-    {
-      "category_id": 1067,
-      "meaning_id": 1165,
-      "category": "astronomical term"
     },
     {
       "category_id": 1068,
@@ -86325,7 +86285,7 @@
     {
       "category_id": 1077,
       "meaning_id": 1197,
-      "category": "astrological place"
+      "category": "astrological cardine"
     },
     {
       "category_id": 1078,
@@ -86355,7 +86315,7 @@
     {
       "category_id": 1083,
       "meaning_id": 1199,
-      "category": "astrological place"
+      "category": "astrological cardine"
     },
     {
       "category_id": 1084,
@@ -86385,7 +86345,7 @@
     {
       "category_id": 1089,
       "meaning_id": 1193,
-      "category": "astrological place"
+      "category": "astrological cardine"
     },
     {
       "category_id": 1090,
@@ -86465,7 +86425,7 @@
     {
       "category_id": 1106,
       "meaning_id": 1161,
-      "category": "astronomical term"
+      "category": "astronomical quantity"
     },
     {
       "category_id": 1107,
@@ -86480,7 +86440,7 @@
     {
       "category_id": 1109,
       "meaning_id": 1200,
-      "category": "astrological place"
+      "category": "astrological cardine"
     },
     {
       "category_id": 1110,
@@ -86820,7 +86780,7 @@
     {
       "category_id": 1227,
       "meaning_id": 1301,
-      "category": "astronomical term"
+      "category": "temporal expression"
     },
     {
       "category_id": 1229,
@@ -86865,7 +86825,7 @@
     {
       "category_id": 1239,
       "meaning_id": 1307,
-      "category": "astronomical term"
+      "category": "planetary position"
     },
     {
       "category_id": 1240,
@@ -87040,12 +87000,7 @@
     {
       "category_id": 1291,
       "meaning_id": 1346,
-      "category": "attribute of time"
-    },
-    {
-      "category_id": 1292,
-      "meaning_id": 1347,
-      "category": "attribute of time"
+      "category": "unit of time"
     },
     {
       "category_id": 1293,
@@ -87260,7 +87215,7 @@
     {
       "category_id": 1342,
       "meaning_id": 1390,
-      "category": "astronomical term"
+      "category": "lunar phase"
     },
     {
       "category_id": 1343,
@@ -87295,7 +87250,7 @@
     {
       "category_id": 1349,
       "meaning_id": 1396,
-      "category": "astronomical term"
+      "category": "relative position"
     },
     {
       "category_id": 1350,
@@ -87310,12 +87265,12 @@
     {
       "category_id": 1353,
       "meaning_id": 1399,
-      "category": "astronomical term"
+      "category": "astronomical quantity"
     },
     {
       "category_id": 1354,
       "meaning_id": 1400,
-      "category": "astronomical term"
+      "category": "synodic phenomenon"
     },
     {
       "category_id": 1357,
@@ -87750,7 +87705,7 @@
     {
       "category_id": 1444,
       "meaning_id": 1487,
-      "category": "astronomical term"
+      "category": "planetary motion"
     },
     {
       "category_id": 1445,
@@ -88015,7 +87970,7 @@
     {
       "category_id": 1511,
       "meaning_id": 1550,
-      "category": "astronomical term"
+      "category": "star or constellation"
     },
     {
       "category_id": 1512,
@@ -88106,11 +88061,6 @@
       "category_id": 1535,
       "meaning_id": 1564,
       "category": "cosmological concept"
-    },
-    {
-      "category_id": 1539,
-      "meaning_id": 1568,
-      "category": "astronomical term"
     },
     {
       "category_id": 1540,
@@ -89000,7 +88950,7 @@
     {
       "category_id": 1767,
       "meaning_id": 1785,
-      "category": "astronomical term"
+      "category": "eclipse phenomenon"
     },
     {
       "category_id": 1768,
@@ -89015,7 +88965,7 @@
     {
       "category_id": 1770,
       "meaning_id": 1788,
-      "category": "astronomical term"
+      "category": "temporal expression"
     },
     {
       "category_id": 1771,
@@ -89190,7 +89140,7 @@
     {
       "category_id": 1815,
       "meaning_id": 1832,
-      "category": "astronomical term"
+      "category": "zodiac sign"
     },
     {
       "category_id": 1816,
@@ -89978,11 +89928,6 @@
       "category": "astrological"
     },
     {
-      "category_id": 1980,
-      "meaning_id": 1420,
-      "category": "astronomical term"
-    },
-    {
       "category_id": 1981,
       "meaning_id": 1420,
       "category": "astrological"
@@ -90000,7 +89945,7 @@
     {
       "category_id": 1984,
       "meaning_id": 1988,
-      "category": "astronomical term"
+      "category": "relative position"
     },
     {
       "category_id": 1985,
@@ -90375,7 +90320,7 @@
     {
       "category_id": 2065,
       "meaning_id": 2067,
-      "category": "time interval"
+      "category": "watch"
     },
     {
       "category_id": 2067,
@@ -90625,7 +90570,7 @@
     {
       "category_id": 2127,
       "meaning_id": 2123,
-      "category": "astronomical term"
+      "category": "annual phenomenon"
     },
     {
       "category_id": 2128,
@@ -90835,7 +90780,7 @@
     {
       "category_id": 2173,
       "meaning_id": 1178,
-      "category": "astronomical term"
+      "category": "astrological cardine"
     },
     {
       "category_id": 2174,
@@ -90940,7 +90885,7 @@
     {
       "category_id": 2194,
       "meaning_id": 2196,
-      "category": "astronomical term"
+      "category": "brightness"
     },
     {
       "category_id": 2195,
@@ -91190,7 +91135,7 @@
     {
       "category_id": 2247,
       "meaning_id": 2249,
-      "category": "astronomical term"
+      "category": "star or constellation"
     },
     {
       "category_id": 2248,
@@ -91205,11 +91150,6 @@
     {
       "category_id": 2250,
       "meaning_id": 2252,
-      "category": "time interval"
-    },
-    {
-      "category_id": 2251,
-      "meaning_id": 2253,
       "category": "time interval"
     },
     {
@@ -91715,7 +91655,7 @@
     {
       "category_id": 2369,
       "meaning_id": 2303,
-      "category": "astronomical term"
+      "category": "planetary motion"
     },
     {
       "category_id": 2370,
@@ -91725,7 +91665,7 @@
     {
       "category_id": 2371,
       "meaning_id": 2307,
-      "category": "astronomical term"
+      "category": "planetary position"
     },
     {
       "category_id": 2372,
@@ -92050,12 +91990,12 @@
     {
       "category_id": 2437,
       "meaning_id": 2386,
-      "category": "astronomical term"
+      "category": "astronomical circle"
     },
     {
       "category_id": 2438,
       "meaning_id": 2387,
-      "category": "astronomical term"
+      "category": "spatial"
     },
     {
       "category_id": 2439,
@@ -92180,12 +92120,7 @@
     {
       "category_id": 2465,
       "meaning_id": 2416,
-      "category": "astronomical term"
-    },
-    {
-      "category_id": 2466,
-      "meaning_id": 2417,
-      "category": "astronomical term"
+      "category": "zodiac sign"
     },
     {
       "category_id": 2467,
@@ -92225,7 +92160,7 @@
     {
       "category_id": 2478,
       "meaning_id": 2431,
-      "category": "astronomical term"
+      "category": "practice"
     },
     {
       "category_id": 2480,
@@ -93660,7 +93595,7 @@
     {
       "category_id": 2785,
       "meaning_id": 2687,
-      "category": "astrological"
+      "category": "astrological sympathy"
     },
     {
       "category_id": 2786,
@@ -93725,12 +93660,12 @@
     {
       "category_id": 2800,
       "meaning_id": 2701,
-      "category": "astrological"
+      "category": "astrological sympathy"
     },
     {
       "category_id": 2801,
       "meaning_id": 2702,
-      "category": "astronomical term"
+      "category": "geometrical entity"
     },
     {
       "category_id": 2802,
@@ -93911,11 +93846,6 @@
       "category_id": 2839,
       "meaning_id": 2737,
       "category": "motion"
-    },
-    {
-      "category_id": 2840,
-      "meaning_id": 2739,
-      "category": "astrological position"
     },
     {
       "category_id": 2843,
@@ -94226,11 +94156,6 @@
       "category_id": 2908,
       "meaning_id": 2818,
       "category": "season"
-    },
-    {
-      "category_id": 2909,
-      "meaning_id": 2820,
-      "category": "astronomical term"
     },
     {
       "category_id": 2910,
@@ -95223,11 +95148,6 @@
       "category": "celestial object"
     },
     {
-      "category_id": 3113,
-      "meaning_id": 2972,
-      "category": "astronomical"
-    },
-    {
       "category_id": 3114,
       "meaning_id": 2973,
       "category": "motion"
@@ -95908,11 +95828,6 @@
       "category": "decan"
     },
     {
-      "category_id": 3259,
-      "meaning_id": 274,
-      "category": "time interval"
-    },
-    {
       "category_id": 3260,
       "meaning_id": 3078,
       "category": "zodiac sign quality"
@@ -95933,83 +95848,8 @@
       "category": "astronomical quantity"
     },
     {
-      "category_id": 3264,
-      "meaning_id": 381,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3265,
-      "meaning_id": 577,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3266,
-      "meaning_id": 188,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3267,
-      "meaning_id": 3040,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3268,
-      "meaning_id": 2136,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3269,
-      "meaning_id": 2656,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3270,
-      "meaning_id": 2654,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3271,
-      "meaning_id": 273,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3272,
-      "meaning_id": 367,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3273,
-      "meaning_id": 3000,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3274,
-      "meaning_id": 951,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3275,
-      "meaning_id": 2659,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3276,
-      "meaning_id": 272,
-      "category": "time interval"
-    },
-    {
       "category_id": 3277,
       "meaning_id": 964,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3278,
-      "meaning_id": 950,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3279,
-      "meaning_id": 3003,
       "category": "time interval"
     },
     {
@@ -96018,28 +95858,8 @@
       "category": "month"
     },
     {
-      "category_id": 3281,
-      "meaning_id": 368,
-      "category": "time interval"
-    },
-    {
       "category_id": 3282,
       "meaning_id": 806,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3283,
-      "meaning_id": 953,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3284,
-      "meaning_id": 960,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3285,
-      "meaning_id": 805,
       "category": "time interval"
     },
     {
@@ -96048,164 +95868,9 @@
       "category": "month"
     },
     {
-      "category_id": 3287,
-      "meaning_id": 2658,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3288,
-      "meaning_id": 3004,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3289,
-      "meaning_id": 143,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3290,
-      "meaning_id": 780,
-      "category": "time interval"
-    },
-    {
       "category_id": 3291,
       "meaning_id": 780,
       "category": "month"
-    },
-    {
-      "category_id": 3292,
-      "meaning_id": 956,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3293,
-      "meaning_id": 957,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3294,
-      "meaning_id": 954,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3295,
-      "meaning_id": 949,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3296,
-      "meaning_id": 955,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3297,
-      "meaning_id": 380,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3298,
-      "meaning_id": 808,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3299,
-      "meaning_id": 3008,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3300,
-      "meaning_id": 2655,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3301,
-      "meaning_id": 3005,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3302,
-      "meaning_id": 781,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3303,
-      "meaning_id": 807,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3304,
-      "meaning_id": 919,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3305,
-      "meaning_id": 782,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3306,
-      "meaning_id": 804,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3307,
-      "meaning_id": 952,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3308,
-      "meaning_id": 279,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3309,
-      "meaning_id": 293,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3310,
-      "meaning_id": 3002,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3311,
-      "meaning_id": 3001,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3312,
-      "meaning_id": 3009,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3313,
-      "meaning_id": 3006,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3314,
-      "meaning_id": 2999,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3315,
-      "meaning_id": 783,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3316,
-      "meaning_id": 803,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3317,
-      "meaning_id": 809,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3318,
-      "meaning_id": 779,
-      "category": "time interval"
     },
     {
       "category_id": 3319,
@@ -96393,16 +96058,6 @@
       "category": "mathematical expression"
     },
     {
-      "category_id": 3361,
-      "meaning_id": 2825,
-      "category": "time interval"
-    },
-    {
-      "category_id": 3362,
-      "meaning_id": 2460,
-      "category": "time interval"
-    },
-    {
       "category_id": 3363,
       "meaning_id": 2342,
       "category": "spatial"
@@ -96448,11 +96103,6 @@
       "category": "astrological"
     },
     {
-      "category_id": 3372,
-      "meaning_id": 976,
-      "category": "time interval"
-    },
-    {
       "category_id": 3373,
       "meaning_id": 976,
       "category": "month"
@@ -96478,11 +96128,6 @@
       "category": "star"
     },
     {
-      "category_id": 3380,
-      "meaning_id": 3109,
-      "category": "astronomical term"
-    },
-    {
       "category_id": 3381,
       "meaning_id": 3110,
       "category": "meteorological phenomenon"
@@ -96491,11 +96136,6 @@
       "category_id": 3382,
       "meaning_id": 3111,
       "category": "planetary position"
-    },
-    {
-      "category_id": 3383,
-      "meaning_id": 3112,
-      "category": "astronomical"
     },
     {
       "category_id": 3384,
@@ -96898,11 +96538,6 @@
       "category": "zodiac sign quality"
     },
     {
-      "category_id": 3469,
-      "meaning_id": 3151,
-      "category": "astronomical"
-    },
-    {
       "category_id": 3471,
       "meaning_id": 3160,
       "category": "zodiac sign quality"
@@ -97128,11 +96763,6 @@
       "category": "planetary motion"
     },
     {
-      "category_id": 3518,
-      "meaning_id": 3188,
-      "category": "astronomical"
-    },
-    {
       "category_id": 3519,
       "meaning_id": 3188,
       "category": "spatial"
@@ -97283,11 +96913,6 @@
       "category": "zodiac sign quality"
     },
     {
-      "category_id": 3549,
-      "meaning_id": 3203,
-      "category": "astronomical"
-    },
-    {
       "category_id": 3550,
       "meaning_id": 3204,
       "category": "visual perception"
@@ -97411,11 +97036,6 @@
       "category_id": 3576,
       "meaning_id": 3230,
       "category": "practice"
-    },
-    {
-      "category_id": 3577,
-      "meaning_id": 3232,
-      "category": "astronomical"
     },
     {
       "category_id": 3578,
@@ -98673,19 +98293,9 @@
       "category": "geometrical term"
     },
     {
-      "category_id": 7005,
-      "meaning_id": 6599,
-      "category": "astronomical"
-    },
-    {
       "category_id": 7006,
       "meaning_id": 1529,
       "category": "star or constellation"
-    },
-    {
-      "category_id": 7007,
-      "meaning_id": 6600,
-      "category": "astronomical"
     },
     {
       "category_id": 7008,
@@ -100673,11 +100283,6 @@
       "category": "practitioner"
     },
     {
-      "category_id": 7757,
-      "meaning_id": 7333,
-      "category": "astronomical"
-    },
-    {
       "category_id": 7758,
       "meaning_id": 7334,
       "category": "astronomical event"
@@ -101783,11 +101388,6 @@
       "category": "part of constellation"
     },
     {
-      "category_id": 7995,
-      "meaning_id": 7552,
-      "category": "astronomical"
-    },
-    {
       "category_id": 7996,
       "meaning_id": 7553,
       "category": "star or constellation"
@@ -102001,11 +101601,6 @@
       "category_id": 8040,
       "meaning_id": 7593,
       "category": "astrological"
-    },
-    {
-      "category_id": 8041,
-      "meaning_id": 7594,
-      "category": "astronomical"
     },
     {
       "category_id": 8042,
@@ -102445,12 +102040,12 @@
     {
       "category_id": 8131,
       "meaning_id": 3090,
-      "category": "astronomical term"
+      "category": "astronomical quantity"
     },
     {
       "category_id": 8132,
       "meaning_id": 7676,
-      "category": "astronomical term"
+      "category": "astronomical quantity"
     },
     {
       "category_id": 8133,
@@ -102460,7 +102055,7 @@
     {
       "category_id": 8134,
       "meaning_id": 7677,
-      "category": "astronomical term"
+      "category": "astronomical quantity"
     },
     {
       "category_id": 8135,
@@ -103380,7 +102975,7 @@
     {
       "category_id": 8404,
       "meaning_id": 1070,
-      "category": "astrological position"
+      "category": "aspect"
     },
     {
       "category_id": 8405,
@@ -103605,7 +103200,7 @@
     {
       "category_id": 8449,
       "meaning_id": 2117,
-      "category": "star"
+      "category": "planet"
     },
     {
       "category_id": 8450,
@@ -106393,11 +105988,6 @@
       "category": "astrological place"
     },
     {
-      "category_id": 9012,
-      "meaning_id": 2592,
-      "category": "astrological place"
-    },
-    {
       "category_id": 9013,
       "meaning_id": 2612,
       "category": "astrological place"
@@ -106671,6 +106261,401 @@
       "category_id": 9067,
       "meaning_id": 7763,
       "category": "spatial"
+    },
+    {
+      "category_id": 9068,
+      "meaning_id": 3112,
+      "category": "planetary motion"
+    },
+    {
+      "category_id": 9069,
+      "meaning_id": 2834,
+      "category": "terrestrial"
+    },
+    {
+      "category_id": 9070,
+      "meaning_id": 3200,
+      "category": ""
+    },
+    {
+      "category_id": 9071,
+      "meaning_id": 1258,
+      "category": "micro sign"
+    },
+    {
+      "category_id": 9072,
+      "meaning_id": 683,
+      "category": "normal star"
+    },
+    {
+      "category_id": 9073,
+      "meaning_id": 1733,
+      "category": "spatial"
+    },
+    {
+      "category_id": 9074,
+      "meaning_id": 164,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9075,
+      "meaning_id": 165,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9076,
+      "meaning_id": 264,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9077,
+      "meaning_id": 306,
+      "category": "multiplicative operation"
+    },
+    {
+      "category_id": 9078,
+      "meaning_id": 307,
+      "category": "additive operation"
+    },
+    {
+      "category_id": 9079,
+      "meaning_id": 310,
+      "category": "multiplicative operation"
+    },
+    {
+      "category_id": 9080,
+      "meaning_id": 319,
+      "category": "unit of time"
+    },
+    {
+      "category_id": 9081,
+      "meaning_id": 343,
+      "category": "subtractive operation"
+    },
+    {
+      "category_id": 9082,
+      "meaning_id": 355,
+      "category": "unit of time"
+    },
+    {
+      "category_id": 9083,
+      "meaning_id": 369,
+      "category": "watch"
+    },
+    {
+      "category_id": 9084,
+      "meaning_id": 371,
+      "category": "watch"
+    },
+    {
+      "category_id": 9085,
+      "meaning_id": 372,
+      "category": "watch"
+    },
+    {
+      "category_id": 9086,
+      "meaning_id": 392,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9087,
+      "meaning_id": 538,
+      "category": "aspect"
+    },
+    {
+      "category_id": 9088,
+      "meaning_id": 683,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9089,
+      "meaning_id": 720,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9090,
+      "meaning_id": 720,
+      "category": "human figure"
+    },
+    {
+      "category_id": 9091,
+      "meaning_id": 753,
+      "category": "multiplicative operation"
+    },
+    {
+      "category_id": 9092,
+      "meaning_id": 771,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9093,
+      "meaning_id": 834,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9094,
+      "meaning_id": 865,
+      "category": "unit of time"
+    },
+    {
+      "category_id": 9095,
+      "meaning_id": 909,
+      "category": "unit of time"
+    },
+    {
+      "category_id": 9096,
+      "meaning_id": 926,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9097,
+      "meaning_id": 980,
+      "category": "calendrical concept"
+    },
+    {
+      "category_id": 9098,
+      "meaning_id": 992,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9099,
+      "meaning_id": 1024,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9100,
+      "meaning_id": 1026,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9101,
+      "meaning_id": 1065,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9102,
+      "meaning_id": 1077,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9103,
+      "meaning_id": 1078,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9104,
+      "meaning_id": 1134,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9105,
+      "meaning_id": 1178,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9106,
+      "meaning_id": 1248,
+      "category": "watch"
+    },
+    {
+      "category_id": 9107,
+      "meaning_id": 1258,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9108,
+      "meaning_id": 1286,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9109,
+      "meaning_id": 1298,
+      "category": "scribal"
+    },
+    {
+      "category_id": 9110,
+      "meaning_id": 1302,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9111,
+      "meaning_id": 1338,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9112,
+      "meaning_id": 1347,
+      "category": "unit of time"
+    },
+    {
+      "category_id": 9113,
+      "meaning_id": 1384,
+      "category": "relative position"
+    },
+    {
+      "category_id": 9114,
+      "meaning_id": 1500,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9115,
+      "meaning_id": 1527,
+      "category": "unit of time"
+    },
+    {
+      "category_id": 9116,
+      "meaning_id": 1550,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9117,
+      "meaning_id": 1742,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9118,
+      "meaning_id": 1831,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9119,
+      "meaning_id": 1832,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9120,
+      "meaning_id": 2005,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9121,
+      "meaning_id": 2059,
+      "category": "division operation"
+    },
+    {
+      "category_id": 9122,
+      "meaning_id": 2206,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9123,
+      "meaning_id": 2233,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9124,
+      "meaning_id": 2249,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9125,
+      "meaning_id": 2253,
+      "category": "position"
+    },
+    {
+      "category_id": 9126,
+      "meaning_id": 2325,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9127,
+      "meaning_id": 2382,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9128,
+      "meaning_id": 2416,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9129,
+      "meaning_id": 2526,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9130,
+      "meaning_id": 2594,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9131,
+      "meaning_id": 2612,
+      "category": "emic category"
+    },
+    {
+      "category_id": 9132,
+      "meaning_id": 2788,
+      "category": "subtractive operation"
+    },
+    {
+      "category_id": 9133,
+      "meaning_id": 2792,
+      "category": "multiplicative operation"
+    },
+    {
+      "category_id": 9134,
+      "meaning_id": 2793,
+      "category": "additive operation"
+    },
+    {
+      "category_id": 9135,
+      "meaning_id": 2808,
+      "category": "additive operation"
+    },
+    {
+      "category_id": 9136,
+      "meaning_id": 2815,
+      "category": "additive operation"
+    },
+    {
+      "category_id": 9137,
+      "meaning_id": 2817,
+      "category": "subtractive operation"
+    },
+    {
+      "category_id": 9138,
+      "meaning_id": 2828,
+      "category": "additive operation"
+    },
+    {
+      "category_id": 9139,
+      "meaning_id": 2945,
+      "category": "additive operation"
+    },
+    {
+      "category_id": 9140,
+      "meaning_id": 3131,
+      "category": "unit of time"
+    },
+    {
+      "category_id": 9141,
+      "meaning_id": 3151,
+      "category": "astronomical circle"
+    },
+    {
+      "category_id": 9142,
+      "meaning_id": 6599,
+      "category": "motion"
+    },
+    {
+      "category_id": 9143,
+      "meaning_id": 7594,
+      "category": "lunar phenomenon"
+    },
+    {
+      "category_id": 9144,
+      "meaning_id": 7594,
+      "category": "solar phenomenon"
+    },
+    {
+      "category_id": 9145,
+      "meaning_id": 7672,
+      "category": "calendrical concept"
+    },
+    {
+      "category_id": 9146,
+      "meaning_id": 7763,
+      "category": "emic category"
     }
   ],
   "variants": [
@@ -193969,7 +193954,7 @@
       "line": "fr. 1, i, 14-15",
       "meaning_id": 3112,
       "page": "I: 284-286 + II: 420-427",
-      "comment": ""
+      "comment": "Jones (1999):  The 'second change of direction in anomaly' must refer to one of Mercury's stations, perhaps the one that falls dose to first morning visibility (which is only a few days after the other station)."
     },
     {
       "quotation_id": 3078,
