@@ -106658,6 +106658,1403 @@
       "category": "emic category"
     }
   ],
+  "categoryTree": [
+    {
+      "node_id": 1,
+      "label": "time interval",
+      "parent_id": 133,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 2,
+      "label": "descriptive term",
+      "parent_id": 77,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 3,
+      "label": "astronomical phenomenon",
+      "parent_id": 47,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 7,
+      "label": "practitioner",
+      "parent_id": 72,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 8,
+      "label": "astrological place",
+      "parent_id": 135,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 9,
+      "label": "multiplicative operation",
+      "parent_id": 102,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 10,
+      "label": "cardinal direction",
+      "parent_id": 139,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 11,
+      "label": "relative position",
+      "parent_id": 139,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 12,
+      "label": "cardinal point",
+      "parent_id": 135,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 13,
+      "label": "planet",
+      "parent_id": 81,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 14,
+      "label": "direction of motion",
+      "parent_id": 113,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 15,
+      "label": "position",
+      "parent_id": 139,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 16,
+      "label": "unit of length",
+      "parent_id": 139,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 17,
+      "label": "astral concept",
+      "parent_id": null,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 18,
+      "label": "expression of relative position",
+      "parent_id": 139,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 19,
+      "label": "attribute of time",
+      "parent_id": 133,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 20,
+      "label": "visual perception",
+      "parent_id": null,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 21,
+      "label": "astronomical term",
+      "parent_id": 47,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 23,
+      "label": "astronomical instrument",
+      "parent_id": 47,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 24,
+      "label": "subtractive operation",
+      "parent_id": 102,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 25,
+      "label": "month",
+      "parent_id": 40,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 26,
+      "label": "artefact",
+      "parent_id": 72,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 27,
+      "label": "type of wind",
+      "parent_id": null,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 28,
+      "label": "divine entity",
+      "parent_id": 45,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 30,
+      "label": "lunar six interval",
+      "parent_id": 138,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 31,
+      "label": "decan",
+      "parent_id": 103,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 32,
+      "label": "luminary or planetary quality",
+      "parent_id": 81,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 33,
+      "label": "planetary motion",
+      "parent_id": 13,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 34,
+      "label": "epithet of moon(god)",
+      "parent_id": 138,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 35,
+      "label": "practice",
+      "parent_id": 72,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 36,
+      "label": "measurement quantity",
+      "parent_id": null,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 37,
+      "label": "additive operation",
+      "parent_id": 102,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 38,
+      "label": "3 x 12 constellations",
+      "parent_id": 77,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 39,
+      "label": "mathematical entity",
+      "parent_id": 137,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 40,
+      "label": "calendrical concept",
+      "parent_id": 133,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 41,
+      "label": "luminary",
+      "parent_id": 81,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 42,
+      "label": "astronomical event",
+      "parent_id": 47,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 44,
+      "label": "aspect",
+      "parent_id": 123,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 45,
+      "label": "deity",
+      "parent_id": null,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 47,
+      "label": "astronomical",
+      "parent_id": null,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 48,
+      "label": "astrological house",
+      "parent_id": 135,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 49,
+      "label": "creature",
+      "parent_id": null,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 50,
+      "label": "mathematical quantity",
+      "parent_id": 137,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 51,
+      "label": "human figure",
+      "parent_id": 49,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 52,
+      "label": "month name",
+      "parent_id": 25,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 53,
+      "label": "attribute of celestial position",
+      "parent_id": 139,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 54,
+      "label": "comparative operation",
+      "parent_id": 137,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 55,
+      "label": "prediction: operational step",
+      "parent_id": null,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 56,
+      "label": "unit of time",
+      "parent_id": 133,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 57,
+      "label": "lunar position",
+      "parent_id": 138,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 58,
+      "label": "planetary phenomenon",
+      "parent_id": 13,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 59,
+      "label": "phenomenon of Mars, Jupiter, Saturn",
+      "parent_id": 58,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 60,
+      "label": "interval of celestial position",
+      "parent_id": 139,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 61,
+      "label": "part of zodiac sign",
+      "parent_id": 111,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 62,
+      "label": "synodic phenomenon",
+      "parent_id": 58,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 64,
+      "label": "month quality",
+      "parent_id": 25,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 65,
+      "label": "astrological event",
+      "parent_id": 135,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 66,
+      "label": "micro sign",
+      "parent_id": 111,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 67,
+      "label": "stellar phenomenon",
+      "parent_id": 103,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 68,
+      "label": "planetary position",
+      "parent_id": 139,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 69,
+      "label": "lunar phenomenon",
+      "parent_id": 138,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 70,
+      "label": "textual layout",
+      "parent_id": 78,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 71,
+      "label": "part of constellation",
+      "parent_id": 81,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 72,
+      "label": "astral science",
+      "parent_id": null,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 73,
+      "label": "astronomical genre",
+      "parent_id": 47,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 74,
+      "label": "part of day",
+      "parent_id": 1,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 75,
+      "label": "normal star",
+      "parent_id": 103,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 76,
+      "label": "mathematical figure",
+      "parent_id": 137,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 77,
+      "label": "constellation",
+      "parent_id": 81,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 78,
+      "label": "philological term",
+      "parent_id": null,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 79,
+      "label": "meteorological phenomenon",
+      "parent_id": null,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 80,
+      "label": "lunar phase",
+      "parent_id": 138,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 81,
+      "label": "celestial object",
+      "parent_id": null,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 83,
+      "label": "mathematical expression",
+      "parent_id": 137,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 84,
+      "label": "time",
+      "parent_id": 133,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 86,
+      "label": "attribute of duration",
+      "parent_id": 133,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 87,
+      "label": "zodiac sign quality",
+      "parent_id": 111,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 88,
+      "label": "temporal expression",
+      "parent_id": 133,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 89,
+      "label": "lunar month",
+      "parent_id": 25,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 90,
+      "label": "weather condition",
+      "parent_id": null,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 91,
+      "label": "spatial expression",
+      "parent_id": 139,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 92,
+      "label": "observational practice",
+      "parent_id": null,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 93,
+      "label": "subtractive quantity",
+      "parent_id": 24,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 94,
+      "label": "group of stars or constellations",
+      "parent_id": 81,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 95,
+      "label": "divine agency",
+      "parent_id": 45,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 96,
+      "label": "mixed creature",
+      "parent_id": 49,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 98,
+      "label": "discipline",
+      "parent_id": 72,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 99,
+      "label": "season",
+      "parent_id": 40,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 100,
+      "label": "astrological lot",
+      "parent_id": 135,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 101,
+      "label": "animal",
+      "parent_id": null,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 102,
+      "label": "arithmetical operation",
+      "parent_id": 134,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 103,
+      "label": "star",
+      "parent_id": 81,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 104,
+      "label": "point in time",
+      "parent_id": 133,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 106,
+      "label": "wind direction",
+      "parent_id": 79,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 107,
+      "label": "moon system a, time of lunation (g)",
+      "parent_id": 138,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 108,
+      "label": "solar phenomenon",
+      "parent_id": 141,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 109,
+      "label": "geometrical term",
+      "parent_id": 136,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 110,
+      "label": "extispicy",
+      "parent_id": 35,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 111,
+      "label": "zodiac sign",
+      "parent_id": 139,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 112,
+      "label": "lunar quality",
+      "parent_id": 138,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 113,
+      "label": "motion",
+      "parent_id": 139,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 118,
+      "label": "geometrical shape",
+      "parent_id": 136,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 119,
+      "label": "additive quantity",
+      "parent_id": 37,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 120,
+      "label": "celestial phenomenon",
+      "parent_id": null,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 121,
+      "label": "eclipse phenomenon",
+      "parent_id": 41,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 122,
+      "label": "division operation",
+      "parent_id": 102,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 123,
+      "label": "astrological position",
+      "parent_id": 135,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 124,
+      "label": "mathematical operation",
+      "parent_id": 137,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 125,
+      "label": "astronomical quantity",
+      "parent_id": 47,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 126,
+      "label": "animal part",
+      "parent_id": 101,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 127,
+      "label": "ziqpu star",
+      "parent_id": 103,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 128,
+      "label": "shape",
+      "parent_id": null,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 129,
+      "label": "cosmological concept",
+      "parent_id": null,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 130,
+      "label": "unit of celestial position",
+      "parent_id": 139,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 131,
+      "label": "mathematical property",
+      "parent_id": 137,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 133,
+      "label": "temporal concept",
+      "parent_id": null,
+      "node_type": "generated_parent"
+    },
+    {
+      "node_id": 134,
+      "label": "arithmetical",
+      "parent_id": 137,
+      "node_type": "generated_parent"
+    },
+    {
+      "node_id": 135,
+      "label": "astrological",
+      "parent_id": null,
+      "node_type": "generated_parent"
+    },
+    {
+      "node_id": 136,
+      "label": "geometrical entity",
+      "parent_id": 137,
+      "node_type": "generated_parent"
+    },
+    {
+      "node_id": 137,
+      "label": "mathematical",
+      "parent_id": null,
+      "node_type": "generated_parent"
+    },
+    {
+      "node_id": 138,
+      "label": "moon",
+      "parent_id": 41,
+      "node_type": "generated_parent"
+    },
+    {
+      "node_id": 139,
+      "label": "spatial",
+      "parent_id": null,
+      "node_type": "generated_parent"
+    },
+    {
+      "node_id": 140,
+      "label": "phenomenon",
+      "parent_id": null,
+      "node_type": "generated_parent"
+    },
+    {
+      "node_id": 141,
+      "label": "sun",
+      "parent_id": 41,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 142,
+      "label": "brightness",
+      "parent_id": null,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 143,
+      "label": "luminous entity other than star planet luminary",
+      "parent_id": 81,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 144,
+      "label": "star or constellation",
+      "parent_id": 81,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 145,
+      "label": "10 degree decan",
+      "parent_id": 31,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 146,
+      "label": "irregular zodiacal decan",
+      "parent_id": 31,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 147,
+      "label": "general expression of influence or signification",
+      "parent_id": 135,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 148,
+      "label": "astrological cardine",
+      "parent_id": 123,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 149,
+      "label": "terrestrial",
+      "parent_id": 139,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 150,
+      "label": "astronomical circle",
+      "parent_id": 139,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 151,
+      "label": "annual phenomenon",
+      "parent_id": 108,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 152,
+      "label": "scribal",
+      "parent_id": null,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 153,
+      "label": "astrological sympathy",
+      "parent_id": 135,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 154,
+      "label": "emic category",
+      "parent_id": null,
+      "node_type": "existing"
+    },
+    {
+      "node_id": 155,
+      "label": "watch",
+      "parent_id": 1,
+      "node_type": "existing"
+    }
+  ],
+  "categoryEdges": [
+    {
+      "child_id": 1,
+      "parent_id": 133,
+      "is_primary": true
+    },
+    {
+      "child_id": 2,
+      "parent_id": 77,
+      "is_primary": true
+    },
+    {
+      "child_id": 3,
+      "parent_id": 47,
+      "is_primary": true
+    },
+    {
+      "child_id": 7,
+      "parent_id": 72,
+      "is_primary": true
+    },
+    {
+      "child_id": 8,
+      "parent_id": 135,
+      "is_primary": true
+    },
+    {
+      "child_id": 9,
+      "parent_id": 102,
+      "is_primary": true
+    },
+    {
+      "child_id": 10,
+      "parent_id": 139,
+      "is_primary": true
+    },
+    {
+      "child_id": 11,
+      "parent_id": 139,
+      "is_primary": true
+    },
+    {
+      "child_id": 12,
+      "parent_id": 135,
+      "is_primary": true
+    },
+    {
+      "child_id": 13,
+      "parent_id": 81,
+      "is_primary": true
+    },
+    {
+      "child_id": 14,
+      "parent_id": 113,
+      "is_primary": true
+    },
+    {
+      "child_id": 15,
+      "parent_id": 139,
+      "is_primary": true
+    },
+    {
+      "child_id": 16,
+      "parent_id": 139,
+      "is_primary": true
+    },
+    {
+      "child_id": 18,
+      "parent_id": 139,
+      "is_primary": true
+    },
+    {
+      "child_id": 19,
+      "parent_id": 133,
+      "is_primary": true
+    },
+    {
+      "child_id": 21,
+      "parent_id": 47,
+      "is_primary": true
+    },
+    {
+      "child_id": 23,
+      "parent_id": 47,
+      "is_primary": true
+    },
+    {
+      "child_id": 24,
+      "parent_id": 102,
+      "is_primary": true
+    },
+    {
+      "child_id": 25,
+      "parent_id": 40,
+      "is_primary": true
+    },
+    {
+      "child_id": 26,
+      "parent_id": 72,
+      "is_primary": true
+    },
+    {
+      "child_id": 28,
+      "parent_id": 45,
+      "is_primary": true
+    },
+    {
+      "child_id": 30,
+      "parent_id": 138,
+      "is_primary": true
+    },
+    {
+      "child_id": 31,
+      "parent_id": 103,
+      "is_primary": true
+    },
+    {
+      "child_id": 32,
+      "parent_id": 81,
+      "is_primary": true
+    },
+    {
+      "child_id": 33,
+      "parent_id": 13,
+      "is_primary": true
+    },
+    {
+      "child_id": 33,
+      "parent_id": 141,
+      "is_primary": false
+    },
+    {
+      "child_id": 34,
+      "parent_id": 138,
+      "is_primary": true
+    },
+    {
+      "child_id": 35,
+      "parent_id": 72,
+      "is_primary": true
+    },
+    {
+      "child_id": 37,
+      "parent_id": 102,
+      "is_primary": true
+    },
+    {
+      "child_id": 38,
+      "parent_id": 77,
+      "is_primary": true
+    },
+    {
+      "child_id": 39,
+      "parent_id": 137,
+      "is_primary": true
+    },
+    {
+      "child_id": 40,
+      "parent_id": 133,
+      "is_primary": true
+    },
+    {
+      "child_id": 41,
+      "parent_id": 81,
+      "is_primary": true
+    },
+    {
+      "child_id": 42,
+      "parent_id": 47,
+      "is_primary": true
+    },
+    {
+      "child_id": 44,
+      "parent_id": 123,
+      "is_primary": true
+    },
+    {
+      "child_id": 48,
+      "parent_id": 135,
+      "is_primary": true
+    },
+    {
+      "child_id": 50,
+      "parent_id": 137,
+      "is_primary": true
+    },
+    {
+      "child_id": 51,
+      "parent_id": 49,
+      "is_primary": true
+    },
+    {
+      "child_id": 52,
+      "parent_id": 25,
+      "is_primary": true
+    },
+    {
+      "child_id": 53,
+      "parent_id": 139,
+      "is_primary": true
+    },
+    {
+      "child_id": 54,
+      "parent_id": 137,
+      "is_primary": true
+    },
+    {
+      "child_id": 56,
+      "parent_id": 133,
+      "is_primary": true
+    },
+    {
+      "child_id": 57,
+      "parent_id": 138,
+      "is_primary": true
+    },
+    {
+      "child_id": 58,
+      "parent_id": 13,
+      "is_primary": true
+    },
+    {
+      "child_id": 59,
+      "parent_id": 58,
+      "is_primary": true
+    },
+    {
+      "child_id": 60,
+      "parent_id": 139,
+      "is_primary": true
+    },
+    {
+      "child_id": 61,
+      "parent_id": 111,
+      "is_primary": true
+    },
+    {
+      "child_id": 62,
+      "parent_id": 58,
+      "is_primary": true
+    },
+    {
+      "child_id": 64,
+      "parent_id": 25,
+      "is_primary": true
+    },
+    {
+      "child_id": 65,
+      "parent_id": 135,
+      "is_primary": true
+    },
+    {
+      "child_id": 66,
+      "parent_id": 111,
+      "is_primary": true
+    },
+    {
+      "child_id": 67,
+      "parent_id": 103,
+      "is_primary": true
+    },
+    {
+      "child_id": 68,
+      "parent_id": 139,
+      "is_primary": true
+    },
+    {
+      "child_id": 69,
+      "parent_id": 138,
+      "is_primary": true
+    },
+    {
+      "child_id": 70,
+      "parent_id": 78,
+      "is_primary": true
+    },
+    {
+      "child_id": 71,
+      "parent_id": 81,
+      "is_primary": true
+    },
+    {
+      "child_id": 73,
+      "parent_id": 47,
+      "is_primary": true
+    },
+    {
+      "child_id": 74,
+      "parent_id": 1,
+      "is_primary": true
+    },
+    {
+      "child_id": 75,
+      "parent_id": 103,
+      "is_primary": true
+    },
+    {
+      "child_id": 76,
+      "parent_id": 137,
+      "is_primary": true
+    },
+    {
+      "child_id": 77,
+      "parent_id": 81,
+      "is_primary": true
+    },
+    {
+      "child_id": 80,
+      "parent_id": 138,
+      "is_primary": true
+    },
+    {
+      "child_id": 83,
+      "parent_id": 137,
+      "is_primary": true
+    },
+    {
+      "child_id": 84,
+      "parent_id": 133,
+      "is_primary": true
+    },
+    {
+      "child_id": 86,
+      "parent_id": 133,
+      "is_primary": true
+    },
+    {
+      "child_id": 87,
+      "parent_id": 111,
+      "is_primary": true
+    },
+    {
+      "child_id": 88,
+      "parent_id": 133,
+      "is_primary": true
+    },
+    {
+      "child_id": 89,
+      "parent_id": 25,
+      "is_primary": true
+    },
+    {
+      "child_id": 91,
+      "parent_id": 139,
+      "is_primary": true
+    },
+    {
+      "child_id": 93,
+      "parent_id": 24,
+      "is_primary": true
+    },
+    {
+      "child_id": 94,
+      "parent_id": 81,
+      "is_primary": true
+    },
+    {
+      "child_id": 95,
+      "parent_id": 45,
+      "is_primary": true
+    },
+    {
+      "child_id": 96,
+      "parent_id": 49,
+      "is_primary": true
+    },
+    {
+      "child_id": 98,
+      "parent_id": 72,
+      "is_primary": true
+    },
+    {
+      "child_id": 99,
+      "parent_id": 40,
+      "is_primary": true
+    },
+    {
+      "child_id": 100,
+      "parent_id": 135,
+      "is_primary": true
+    },
+    {
+      "child_id": 102,
+      "parent_id": 134,
+      "is_primary": true
+    },
+    {
+      "child_id": 103,
+      "parent_id": 81,
+      "is_primary": true
+    },
+    {
+      "child_id": 104,
+      "parent_id": 133,
+      "is_primary": true
+    },
+    {
+      "child_id": 106,
+      "parent_id": 79,
+      "is_primary": true
+    },
+    {
+      "child_id": 107,
+      "parent_id": 138,
+      "is_primary": true
+    },
+    {
+      "child_id": 108,
+      "parent_id": 141,
+      "is_primary": true
+    },
+    {
+      "child_id": 109,
+      "parent_id": 136,
+      "is_primary": true
+    },
+    {
+      "child_id": 110,
+      "parent_id": 35,
+      "is_primary": true
+    },
+    {
+      "child_id": 111,
+      "parent_id": 139,
+      "is_primary": true
+    },
+    {
+      "child_id": 112,
+      "parent_id": 138,
+      "is_primary": true
+    },
+    {
+      "child_id": 113,
+      "parent_id": 139,
+      "is_primary": true
+    },
+    {
+      "child_id": 118,
+      "parent_id": 136,
+      "is_primary": true
+    },
+    {
+      "child_id": 119,
+      "parent_id": 37,
+      "is_primary": true
+    },
+    {
+      "child_id": 121,
+      "parent_id": 41,
+      "is_primary": true
+    },
+    {
+      "child_id": 122,
+      "parent_id": 102,
+      "is_primary": true
+    },
+    {
+      "child_id": 123,
+      "parent_id": 135,
+      "is_primary": true
+    },
+    {
+      "child_id": 124,
+      "parent_id": 137,
+      "is_primary": true
+    },
+    {
+      "child_id": 125,
+      "parent_id": 47,
+      "is_primary": true
+    },
+    {
+      "child_id": 126,
+      "parent_id": 101,
+      "is_primary": true
+    },
+    {
+      "child_id": 127,
+      "parent_id": 103,
+      "is_primary": true
+    },
+    {
+      "child_id": 130,
+      "parent_id": 139,
+      "is_primary": true
+    },
+    {
+      "child_id": 131,
+      "parent_id": 137,
+      "is_primary": true
+    },
+    {
+      "child_id": 134,
+      "parent_id": 137,
+      "is_primary": true
+    },
+    {
+      "child_id": 136,
+      "parent_id": 137,
+      "is_primary": true
+    },
+    {
+      "child_id": 138,
+      "parent_id": 41,
+      "is_primary": true
+    },
+    {
+      "child_id": 141,
+      "parent_id": 41,
+      "is_primary": true
+    },
+    {
+      "child_id": 143,
+      "parent_id": 81,
+      "is_primary": true
+    },
+    {
+      "child_id": 144,
+      "parent_id": 81,
+      "is_primary": true
+    },
+    {
+      "child_id": 145,
+      "parent_id": 31,
+      "is_primary": true
+    },
+    {
+      "child_id": 146,
+      "parent_id": 31,
+      "is_primary": true
+    },
+    {
+      "child_id": 147,
+      "parent_id": 135,
+      "is_primary": true
+    },
+    {
+      "child_id": 148,
+      "parent_id": 123,
+      "is_primary": true
+    },
+    {
+      "child_id": 149,
+      "parent_id": 139,
+      "is_primary": true
+    },
+    {
+      "child_id": 150,
+      "parent_id": 139,
+      "is_primary": true
+    },
+    {
+      "child_id": 151,
+      "parent_id": 108,
+      "is_primary": true
+    },
+    {
+      "child_id": 153,
+      "parent_id": 135,
+      "is_primary": true
+    },
+    {
+      "child_id": 155,
+      "parent_id": 1,
+      "is_primary": true
+    }
+  ],
   "variants": [
     {
       "variant_id": 6,
