@@ -107028,7 +107028,7 @@
     {
       "node_id": 70,
       "label": "textual layout",
-      "parent_id": 78,
+      "parent_id": 152,
       "node_type": "existing"
     },
     {
@@ -107071,12 +107071,6 @@
       "node_id": 77,
       "label": "constellation",
       "parent_id": 81,
-      "node_type": "existing"
-    },
-    {
-      "node_id": 78,
-      "label": "philological term",
-      "parent_id": null,
       "node_type": "existing"
     },
     {
@@ -107761,7 +107755,7 @@
     },
     {
       "child_id": 70,
-      "parent_id": 78,
+      "parent_id": 152,
       "is_primary": true
     },
     {
