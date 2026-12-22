@@ -1,0 +1,28 @@
+---
+layout: ../components/Layout.astro
+title: Network Map
+---
+
+import CategoryMap from "../components/CategoryMap.tsx";
+
+# Network Map
+
+The Network Map offers a visual entry point into the semantic structure of the Zodiac Glossary. Every meaning in the glossary is assigned to one or more semantic categories. Network map brings these categories together in a single view, revealing how they are organized and where they intersect. We invite you to explore it and discover the glossary connections of ancient astral science.
+
+## Our Vision
+
+The semantic categories of the glossary originally formed a flat list of labels. To give them structure, our team arranged them into a hierarchy, assigning each category a broader parent and introducing new umbrella categories where none yet existed. This work was carried out collaboratively by members of the project, category by category. We sought a visualization that would represent both the hierarchy and the connections that cut across it.
+
+## How We Developed It
+
+The Network Map rests entirely on scholarly work. Members of our team assigned each lemma to its semantic categories and arranged the categories into a structure of nodes, so that broader concepts branch into more specific ones. Since a category may belong to more than one broader category, this structure is not a tree structure, but a network of connections. On the map, each top-level category forms a network together with the categories linked beneath it.
+
+## How to Read the Map
+
+- Each circle represents a category. Its size reflects the number of entries it contains, including those in its subcategories.
+- A gray line connects a category to its parent.
+- Categories that share many entries appear close together, so proximity on the map reflects shared lemmata. These connections are not drawn as lines; they emerge from the arrangement of the map itself.
+- Hover over a category to highlight its parent and subcategories, or click it to list its entries below the map.
+- Zoom with the + and − buttons, by pinching, or by holding Ctrl (Cmd on a Mac) while scrolling.
+
+<CategoryMap client:load />
